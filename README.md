@@ -29,3 +29,4 @@ A real-world Relational Database Management System (RDBMS) web application built
 - **Security Admin:** Role = `Security Officer (Admin)`, ID = `SEC-01`, Password = `admin123`
 - **Campus User (Oyshe):** Role = `Campus User`, ID = `2024-3-60-494`, Password = `pass123`
 - **Campus User (Amith):** Role = `Campus User`, ID = `2024-3-60-607`, Password = `pass123`
+- **Campus User (Rafi):** Role = `Campus User`, ID = `2024-3-60-056`, Password = `pass123`
